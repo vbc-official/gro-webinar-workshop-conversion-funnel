@@ -1,0 +1,17 @@
+{
+  "name": "gro-webinar-workshop-conversion-funnel",
+  "displayName": "High-Show-Up Webinar and Live Workshop Conversion Funnels (Phễu chuyển đổi Webinar và Workshop trực tuyến có tỷ lệ tham dự cao)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-webinar-workshop-conversion-funnel",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Show-Up Webinar and Live Workshop Conversion Funnels | Phễu chuyển đổi Webinar và Workshop trực tuyến có tỷ lệ tham dự cao - Thiết kế phễu webinar và workshop khép kín từ trang",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-webinar-workshop-conversion-funnel (Phễu chuyển đổi Webinar và Workshop trực tuyến có tỷ lệ tham dự cao) to my current task",
+    "Validate inputs and checklist for gro-webinar-workshop-conversion-funnel"
+  ]
+}
